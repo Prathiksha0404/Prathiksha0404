@@ -18,7 +18,7 @@
 
 ## 👩‍💻 About Me
 
-🎓 **MCA Student** at NMAM Institute of Technology, Nitte, Karnataka (SGPA: 8.8/10)  
+🎓 **MCA Student** at NMAM Institute of Technology, Nitte, Karnataka (CGPA: 9.09/10)  
 💡 Passionate about building full-stack web applications and solving real-world problems  
 🔍 Actively seeking opportunities to apply and grow my development skills  
 📍 Based in Karkala, Karnataka, India  
