@@ -62,11 +62,20 @@
 ### 📦 Inventory Management System | PHP, MySQL
 > A web-based system to manage products, categories, and orders with full CRUD operations and database integration for efficient inventory tracking.
 
+### 🏦 Bank Management System | Java, MySQL
+> Developed a banking application to manage customer accounts, deposits, withdrawals, fund transfers, and transaction history with secure database integration.
+
+### 💼 Job Portal System | MERN Stack
+> A full-stack recruitment platform where job seekers can create profiles, search and apply for jobs, while recruiters can post job openings and manage applications.
+
+### 🧠 Quiz Bowl Management System | MERN Stack
+> A web-based quiz management platform that enables administrators to create quizzes, manage participants, automate scoring, display leaderboards, and generate results in real time.
+
 ### 🐾 Pet Adoption System | Node.js, Express.js, MongoDB
-> Full-stack web app for pet adoption — users can browse pets and submit adoption requests. Features REST APIs, CRUD operations, and a responsive UI.
+> Full-stack web app for pet adoption where users can browse pets, submit adoption requests, and track application status. Features REST APIs, CRUD operations, and a responsive UI.
 
 ### 🔍 Lost and Found Notice Board | Python, Django, SQLite
-> A campus web app for reporting and finding lost items. Includes user authentication, item search, and secure CRUD operations.
+> A campus web application for reporting and locating lost items with user authentication, advanced search, and secure CRUD operations.
 
 ---
 
