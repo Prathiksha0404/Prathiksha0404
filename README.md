@@ -110,7 +110,7 @@
 
 | Degree | Institution | Score |
 |---|---|---|
-| MCA | NMAM Institute of Technology, Nitte | SGPA: 8.8/10 |
+| MCA | NMAM Institute of Technology, Nitte | CGPA: 9.09/10 |
 | BCA | Dr. NSAM First Grade College, Nitte | CGPA: 9.84/10 |
 | Pre-University | S.N.V PU College, Karkala | 95.83% |
 
