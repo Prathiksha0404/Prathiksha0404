@@ -81,6 +81,11 @@
 
 ## 💼 Experience
 
+**Software Development Intern** — *Bharat Electronics Limited (BEL), Bengaluru* *(Jul 2026 – Aug 2026)*  
+- Contributed to an industrial generator **predictive maintenance engine** using Python and AI/ML techniques for fault prediction  
+- Handled data preprocessing, feature engineering, and model development  
+- Collaborated with the team on testing and validation, gaining hands-on experience across the AI/ML development lifecycle  
+
 **Web Development Intern** — *Saara IT Solutions, Karkala* *(Jun 2024 – Jul 2024)*  
 - Contributed to the **Site Seeker** web app using ASP.NET, C#, and MySQL  
 - Wrote and optimized SQL queries; assisted in backend development and database management  
